@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pawlio - Shopping Cart</title>
+  <link rel="stylesheet" href="./css files/cart.css">
+</head>
+
+<body>
+
+  <header>
+    <h1>Pawlio Shopping Cart 🛒</h1>
+  </header>
+
+  <section class="cart-container">
+
+    <div class="cart-item">
+      <img src="https://images.unsplash.com/photo-1517849845537-4d257902454a" alt="Dog">
+      <div class="item-details">
+        <h2>Golden Retriever</h2>
+        <p>$800</p>
+      </div>
+      <button class="remove-btn">Remove</button>
+    </div>
+
+    <div class="cart-item">
+      <img src="https://images.unsplash.com/photo-1518791841217-8f162f1e1131" alt="Cat">
+      <div class="item-details">
+        <h2>Persian Cat</h2>
+        <p>$700</p>
+      </div>
+      <button class="remove-btn">Remove</button>
+    </div>
+
+    <div class="cart-item">
+      <img src="https://images.unsplash.com/photo-1522069169874-c58ec4b76be5" alt="Fish">
+      <div class="item-details">
+        <h2>Goldfish</h2>
+        <p>$20</p>
+      </div>
+      <button class="remove-btn">Remove</button>
+    </div>
+
+  </section>
+
+  <section class="cart-summary">
+    <h2>Total: $1520</h2>
+    <button class="checkout-btn">Checkout</button>
+  </section>
+
+  <script>
+    const removeButtons = document.querySelectorAll(".remove-btn");
+
+    removeButtons.forEach(button => {
+      button.addEventListener("click", () => {
+        button.parentElement.remove();
+        updateTotal();
+      });
+    });
+
+    function updateTotal() {
+      let total = 0;
+      const prices = document.querySelectorAll(".item-details p");
+
+      prices.forEach(price => {
+        total += parseInt(price.innerText.replace("$", ""));
+      });
+
+      document.querySelector(".cart-summary h2").innerText = "Total: $" + total;
+    }
+  </script>
+
+</body>
+
+</html>

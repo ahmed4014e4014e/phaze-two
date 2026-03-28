@@ -1,0 +1,45 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f4f6f8;
+}
+
+header {
+  background: #ff914d;
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.container {
+  padding: 40px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.policy {
+  background: white;
+  margin-bottom: 20px;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.policy h2 {
+  margin-bottom: 10px;
+}
+
+.policy ul {
+  margin-top: 10px;
+}
+
+.policy li {
+  margin-bottom: 8px;
+}
+
+footer {
+  background: #333;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}

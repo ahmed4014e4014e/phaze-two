@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Pawlio Blog</title>
+  <link rel="stylesheet" href="./css files/blog.css">
+</head>
+
+<body>
+
+  <header>
+    <h1>Pawlio Blog 🐾</h1>
+    <p>Tips, guides, and stories for pet lovers</p>
+  </header>
+
+  <section class="blog-container">
+
+    <!-- Blog Post 1 -->
+    <div class="blog-card">
+      <img src="https://images.pexels.com/photos/4587993/pexels-photo-4587993.jpeg" alt="Pet Care">
+      <div class="content">
+        <h2>How to Take Care of Your Pet Daily</h2>
+        <p class="date">March 2026</p>
+        <p>
+          Learn the essential daily habits to keep your pet healthy, happy,
+          and active. From feeding to grooming, we cover it all.
+        </p>
+        <button onclick="readMore(this)">Read More</button>
+        <p class="more-text">
+          Regular feeding schedules, exercise, grooming, and regular vet visits
+          are key to maintaining your pet's health. Always ensure clean water
+          and a safe environment.
+        </p>
+      </div>
+    </div>
+
+    <!-- Blog Post 2 -->
+    <div class="blog-card">
+      <img src="https://images.pexels.com/photos/5731866/pexels-photo-5731866.jpeg" alt="Dog Grooming">
+      <div class="content">
+        <h2>Top Grooming Tips for Dogs & Cats</h2>
+        <p class="date">March 2026</p>
+        <p>
+          Grooming is not just about looks — it’s essential for your pet’s health.
+        </p>
+        <button onclick="readMore(this)">Read More</button>
+        <p class="more-text">
+          Brush your pet regularly, trim nails carefully, and use safe shampoos.
+          Grooming also helps detect skin issues early.
+        </p>
+      </div>
+    </div>
+
+    <!-- Blog Post 3 -->
+    <div class="blog-card">
+      <img src="https://images.pexels.com/photos/128756/pexels-photo-128756.jpeg" alt="Aquarium">
+      <div class="content">
+        <h2>Aquarium Maintenance Made Easy</h2>
+        <p class="date">March 2026</p>
+        <p>
+          Keep your fish happy with a clean and balanced aquarium environment.
+        </p>
+        <button onclick="readMore(this)">Read More</button>
+        <p class="more-text">
+          Regular water changes, filter cleaning, and monitoring water quality
+          are essential for fish health and longevity.
+        </p>
+      </div>
+    </div>
+
+  </section>
+
+  <footer>
+    <p>© 2026 Pawlio Blog. All rights reserved.</p>
+  </footer>
+
+  <script>
+    function readMore(button) {
+      const moreText = button.nextElementSibling;
+      if (moreText.style.display === "block") {
+        moreText.style.display = "none";
+        button.innerText = "Read More";
+      } else {
+        moreText.style.display = "block";
+        button.innerText = "Show Less";
+      }
+    }
+  </script>
+
+</body>
+
+</html>

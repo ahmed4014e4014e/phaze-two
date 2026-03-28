@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Pawlio - Service Scheduling</title>
+  <link rel="stylesheet" href="./css files/services.css">
+</head>
+
+<body>
+
+  <header>
+    <h1>Pawlio Services</h1>
+    <p>Book professional care for your pets</p>
+  </header>
+
+  <section class="services">
+
+    <!-- Grooming -->
+    <div class="card">
+      <img src="./images/alektas-grooming-6877262.jpg" alt="Grooming">
+      <h2>Grooming</h2>
+      <p>Professional grooming for cats and dogs including washing, trimming, and nail care.</p>
+      <button onclick="openForm('Grooming')">Schedule</button>
+    </div>
+
+    <!-- Vaccination -->
+    <div class="card">
+      <img src="./images/ghinzo-vaccination-6933954.jpg" alt="Vaccination">
+      <h2>Vaccination</h2>
+      <p>Keep your pets safe with certified vaccination services by professionals.</p>
+      <button onclick="openForm('Vaccination')">Schedule</button>
+    </div>
+
+    <!-- Aquarium Service -->
+    <div class="card">
+      <img src="./images//publicdomainpictures-animal-21668.jpg" alt="Aquarium Service">
+      <h2>Aquarium Service</h2>
+      <p>Cleaning, setup, and maintenance for your aquarium and fish health.</p>
+      <button onclick="openForm('Aquarium Service')">Schedule</button>
+    </div>
+
+  </section>
+
+  <!-- Booking Form -->
+  <div id="bookingForm" class="form-popup">
+    <form class="form-container">
+      <h2>Book Service</h2>
+
+      <label>Service</label>
+      <input type="text" id="serviceType" readonly>
+
+      <label>Name</label>
+      <input type="text" placeholder="Your Name" required>
+
+      <label>Email</label>
+      <input type="email" placeholder="Your Email" required>
+
+      <label>Date</label>
+      <input type="date" required>
+
+      <label>Time</label>
+      <input type="time" required>
+
+      <button type="submit" class="btn">Confirm Booking</button>
+      <button type="button" class="btn cancel" onclick="closeForm()">Close</button>
+    </form>
+  </div>
+
+  <script>
+    function openForm(service) {
+      document.getElementById("bookingForm").style.display = "block";
+      document.getElementById("serviceType").value = service;
+    }
+
+    function closeForm() {
+      document.getElementById("bookingForm").style.display = "none";
+    }
+  </script>
+
+</body>
+
+</html>

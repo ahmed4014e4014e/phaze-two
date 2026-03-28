@@ -1,0 +1,175 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: #f9f9f9;
+}
+
+/* Navbar */
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  background: #ff914d;
+}
+
+.logo {
+  color: white;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+}
+
+.nav-links li {
+  margin-left: 20px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+}
+
+/* Hero */
+
+.hero {
+  height: 400px;
+  background: url("https://images.unsplash.com/photo-1517849845537-4d257902454a")
+    center/cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+}
+
+.hero-text h2 {
+  font-size: 40px;
+}
+
+.hero-text p {
+  margin: 15px 0;
+}
+
+.hero button {
+  padding: 10px 20px;
+  border: none;
+  background: #ff914d;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* Pets */
+
+.pets {
+  padding: 60px;
+  text-align: center;
+}
+
+.pet-container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 30px;
+}
+
+.pet-card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  width: 250px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.pet-card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* Accessories */
+
+.accessories {
+  background: #fff4ed;
+  padding: 60px;
+  text-align: center;
+}
+
+.accessories-container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 30px;
+}
+
+.acc-card {
+  background: white;
+  padding: 25px;
+  width: 220px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* About */
+
+.about {
+  padding: 60px;
+  text-align: center;
+  max-width: 800px;
+  margin: auto;
+}
+
+/* Footer */
+
+footer {
+  background: #333;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+/* marketplace */
+.marketplace {
+  padding: 60px;
+  text-align: center;
+}
+
+.market-container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.market-card {
+  text-decoration: none;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  width: 250px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: 0.3s;
+}
+
+.market-card:hover {
+  transform: scale(1.05);
+}
+
+.market-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.market-card h3 {
+  padding: 15px;
+  color: #333;
+}
